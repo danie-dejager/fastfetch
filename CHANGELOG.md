@@ -1,3 +1,9 @@
+# Unreleased
+
+Bugfixes:
+* Fixed building with dconf enabled but gio disabled (`-DENABLE_GIO=OFF`). (General)
+* Fixed division by zero when calculating disk I/O rates over a sub-millisecond sampling interval. (Top)
+
 # 2.72.0
 
 Changes:
@@ -31,6 +37,7 @@ Bugfixes:
 * Fixed out-of-bounds reads when parsing malformed CTA-861 EDID extensions. (General)
 * Fixed the init system executable path being truncated on platforms where POSIX `basename()` modifies its argument. (InitSystem, Linux)
 * Fixed undefined behavior from passing negative `char` values to ctype functions. (General)
+* Fixed OS detection failed when `TARGET_DIR_ETC` is set on FreeBSD. (OS, FreeBSD)
 
 Logos:
 * Updated the CuerdOS logo and colors (#2712)
